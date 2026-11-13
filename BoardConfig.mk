@@ -139,6 +139,8 @@ TARGET_COPY_OUT_ODM         := odm
 BOARD_USES_METADATA_PARTITION := true
 BOARD_MOVE_RECOVERY_RESOURCES_TO_VENDOR_BOOT := true
 
+include vendor/lineage/config/BoardConfigReservedSize.mk
+
 # Platform
 TARGET_BOARD_PLATFORM := mt6886
 
