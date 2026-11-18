@@ -9,15 +9,20 @@ DEVICE_PATH := device/xiaomi/zircon
 # A/B
 AB_OTA_UPDATER := true
 AB_OTA_PARTITIONS += \
-    odm_dlkm \
-    system \
-    vendor \
-    system_ext \
-    odm \
-    product \
+    vbmeta \
     boot \
+    init_boot \
+    vendor_boot \
+    vbmeta_system \
+    system \
+    system_ext \
+    product \
+    vbmeta_vendor \
+    vendor \
+    odm \
+    system_dlkm \
     vendor_dlkm \
-    system_dlkm
+    odm_dlkm \
 
 # Architecture
 TARGET_ARCH := arm64
