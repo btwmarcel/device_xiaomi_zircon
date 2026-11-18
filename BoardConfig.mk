@@ -66,7 +66,8 @@ TARGET_KERNEL_CONFIG := \
     vendor/lineage_mgk.config \
     vendor/zircon.config
 TARGET_KERNEL_DTB := \
-    mediatek/mt6886.dtb
+    mediatek/mt6886.dtb \
+    mediatek/zircon.dtbo
 TARGET_KERNEL_SOURCE := kernel/xiaomi/zircon
 TARGET_KERNEL_CLANG_VERSION := r547379
 
