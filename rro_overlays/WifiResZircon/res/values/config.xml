@@ -7,7 +7,7 @@
 -->
 <resources>
     <bool translatable="false" name="config_wifi5ghzSupport">true</bool>
-    <bool translatable="false" name="config_wifi6ghzSupport">true</bool>
+    <bool translatable="false" name="config_wifi6ghzSupport">false</bool>
     <bool translatable="false" name="config_wifiDppAkmSupported">true</bool>
     <bool translatable="false" name="config_wifiSaeH2eSupported">true</bool>
     <bool translatable="false" name="config_wifi_background_scan_support">true</bool>
@@ -21,7 +21,7 @@
     <bool translatable="false" name="config_wifi_softap_ieee80211ac_supported">true</bool>
     <bool translatable="false" name="config_wifiSoftapIeee80211axSupported">true</bool>
     <bool translatable="false" name="config_wifi_softap_sae_supported">true</bool>
-    <bool translatable="false" name="config_wifiSoftap6ghzSupported">true</bool>
+    <bool translatable="false" name="config_wifiSoftap6ghzSupported">false</bool>
     <bool translatable="false" name="config_wifiSoftapAutoUpgradeToBridgedConfigWhenSupported">false</bool>
     <string translatable="false" name="config_wifiSoftap2gChannelList">1-13</string>
     <string translatable="false" name="config_wifiSoftap5gChannelList">36,38,40,42,44,46,48,149,153,157,161,165</string>
