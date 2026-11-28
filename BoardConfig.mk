@@ -229,5 +229,7 @@ BOARD_VENDOR_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/vendor
 BOARD_ODM_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/odm
 SYSTEM_EXT_PRIVATE_SEPOLICY_DIRS += $(DEVICE_PATH)/sepolicy/private
 
+include device/xiaomi/zircon-miuicamera/BoardConfig.mk
+
 # Inherit the proprietary files
 include vendor/xiaomi/zircon/BoardConfigVendor.mk

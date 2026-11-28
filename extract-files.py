@@ -170,6 +170,12 @@ blob_fixups: blob_fixups_user_type = {
 
     'system_ext/priv-app/ImsService/ImsService.apk': blob_fixup()
         .apktool_patch('blob-patches/ImsService/'),
+
+    'vendor/lib64/libaicapturecore.so': blob_fixup()
+        .binary_regex_replace(
+            b'\xc0\xfd\x07\x36\xe8\x17\x40\xb9\x1f\x05\x00\x71\x61\xfd\xff\x54\x68\x8e\x41\xb9\x88\x07\xf8\x36',
+            b'\x80\x00\x00\x36\xe8\x17\x40\xb9\x1f\x05\x00\x71\x21\x00\x00\x54\x68\x8e\x41\xb9\x28\xfd\xff\x36',
+        ),
 }
 
 module = ExtractUtilsModule(

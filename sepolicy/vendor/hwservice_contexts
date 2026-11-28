@@ -10,3 +10,4 @@ vendor.xiaomi.cit.wifi::IWifiService             u:object_r:hal_cit_wifi_hwservi
 vendor.dolby.hardware.dms::IDms                  u:object_r:hal_dms_hwservice:s0
 vendor.xiaomi.hardware.displayfeature::IDisplayFeature u:object_r:vendor_hal_displayfeature_xiaomi_hwservice:s0
 vendor.tms.tmsnfc::ITmsNfc u:object_r:tmsnfc_hwservice:s0
+vendor.xiaomi.hardware.bgservice::IBGService     u:object_r:mtk_hal_bgs_hwservice:s0

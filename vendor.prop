@@ -733,3 +733,5 @@ dalvik.vm.heapminfree=8m
 dalvik.vm.heapsize=512m
 dalvik.vm.heapstartsize=24m
 dalvik.vm.heaptargetutilization=0.46
+persist.vendor.camera.privapp.list=com.android.camera,org.lineageos.aperture
+vendor.camera.aux.packagelist=com.android.camera,org.lineageos.aperture

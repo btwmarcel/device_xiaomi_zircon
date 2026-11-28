@@ -12,3 +12,5 @@ allow mtk_hal_camera sysfs_therm:file { getattr open read write };
 dontaudit mtk_hal_camera default_prop:file r_file_perms;
 dontaudit mtk_hal_camera default_android_hwservice:hwservice_manager find;
 allow mtk_hal_camera persist_data_file:file r_file_perms;
+
+hal_client_domain(platform_app_36, hal_mtk_bgs)
