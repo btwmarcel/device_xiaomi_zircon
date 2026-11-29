@@ -63,16 +63,14 @@ BOARD_KERNEL_CMDLINE := bootopt=64S3,32N2,64N2
 BOARD_KERNEL_PAGESIZE := 4096
 BOARD_KERNEL_IMAGE_NAME := Image.gz
 BOARD_INCLUDE_DTB_IN_BOOTIMG := true
-BOARD_KERNEL_SEPARATED_DTBO := true
+BOARD_PREBUILT_DTBOIMAGE := $(DEVICE_PATH)/prebuilt/dtbo.img
 TARGET_KERNEL_CONFIG := \
     gki_defconfig \
     vendor/mgk_64_k515.config \
     vendor/xiaomi_mgk.config \
     vendor/lineage_mgk.config \
     vendor/zircon.config
-TARGET_KERNEL_DTB := \
-    mediatek/mt6886.dtb \
-    mediatek/zircon.dtbo
+TARGET_KERNEL_DTB := mediatek/mt6886.dtb
 TARGET_KERNEL_SOURCE := kernel/xiaomi/zircon
 TARGET_KERNEL_CLANG_VERSION := r547379
 
