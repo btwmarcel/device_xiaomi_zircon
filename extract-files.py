@@ -178,6 +178,16 @@ blob_fixups: blob_fixups_user_type = {
     'vendor/bin/hw/mt6886/camerahalserver': blob_fixup()
         .add_needed('libshim_cam_y16.so'),
 
+    'vendor/lib64/libmtkcam_hal_core_utils.so': blob_fixup()
+        .sig_replace(
+            'fd 7b c6 a8 c0 03 5f d6 00 02 80 52 5b 23 00 94',
+            'fd 7b c6 a8 c0 03 5f d6 95 ff ff 17 5b 23 00 94',
+        )
+        .sig_replace(
+            'e0 03 15 aa 51 23 00 94 00 02 80 52 4b 23 00 94',
+            'e0 03 15 aa 51 23 00 94 85 ff ff 17 4b 23 00 94',
+        ),
+
     'vendor/lib64/libaicapturecore.so': blob_fixup()
         .binary_regex_replace(
             b'\xc0\xfd\x07\x36\xe8\x17\x40\xb9\x1f\x05\x00\x71\x61\xfd\xff\x54\x68\x8e\x41\xb9\x88\x07\xf8\x36',
