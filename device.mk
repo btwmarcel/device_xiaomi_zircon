@@ -153,6 +153,7 @@ PRODUCT_ENABLE_UFFD_GC := true
 PRODUCT_ENFORCE_RRO_TARGETS := *
 PRODUCT_PACKAGES += \
     ApertureResZircon \
+    CarrierConfigResZircon \
     FrameworksResZircon \
     SettingsResZircon \
     SystemUIResZircon \
