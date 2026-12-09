@@ -308,4 +308,10 @@
     <bool name="config_device_volte_available">true</bool>
     <bool name="config_device_vt_available">true</bool>
     <bool name="config_device_wfc_ims_available">true</bool>
+
+    <integer-array name="config_availableColorModes">
+        <item>257</item> <!-- Standard / Original (HAL_sRGB 0x101) -->
+        <item>258</item> <!-- Vivid (smart_MC 0x102) -->
+        <item>256</item> <!-- Saturated (HAL_native 0x100) -->
+    </integer-array>
 </resources>
