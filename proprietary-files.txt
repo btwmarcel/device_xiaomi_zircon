@@ -1240,7 +1240,6 @@ vendor/etc/media_codecs_c2.xml
 vendor/etc/media_codecs_dolby_audio.xml
 vendor/etc/media_codecs_performance.xml
 vendor/etc/media_codecs_system_default.xml
-vendor/etc/media_profiles_V1_0.xml
 
 # Neural networks
 vendor/bin/hw/android.hardware.neuralnetworks-shim-service-mtk
