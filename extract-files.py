@@ -30,6 +30,10 @@ blob_fixups: blob_fixups_user_type = {
         .binary_regex_replace(
             b'/sys/class/mi_display/disp-DSI-0/brightness_clone\x00',
             b'/sys/class/leds/lcd-backlight/brightness'.ljust(50, b'\x00'),
+        )
+        .sig_replace(
+            '5f 07 00 71 a0 00 00 54 e0 03 13 aa e1 03 1f 2a 4f 21 02 94 a0 00 00 36 68 32 80 52',
+            '5f 07 00 71 a0 00 00 54 68 52 40 b9 08 75 1b 53 1f 0d 00 71 a1 00 00 54 68 32 80 52',
         ),
     ('vendor/bin/hw/android.hardware.media.c2@1.2-mediatek-64b',): blob_fixup()
         .add_needed('libstagefright_foundation-v33.so'),
